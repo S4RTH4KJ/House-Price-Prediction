@@ -43,5 +43,4 @@ California Housing Dataset obtained using Scikit-learn.
 3. Open the Jupyter Notebook.
 4. Run all cells to train and evaluate the models.
 
-## Author
-Sarthak Jondhale
+
